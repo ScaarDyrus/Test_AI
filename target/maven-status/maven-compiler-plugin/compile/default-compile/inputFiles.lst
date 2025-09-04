@@ -1,0 +1,10 @@
+/Users/Pranav/pp/backend-java-player-service/src/main/java/com/app/playerservicejava/PlayerServiceJavaApplication.java
+/Users/Pranav/pp/backend-java-player-service/src/main/java/com/app/playerservicejava/config/ChatClientConfiguration.java
+/Users/Pranav/pp/backend-java-player-service/src/main/java/com/app/playerservicejava/controller/PlayerController.java
+/Users/Pranav/pp/backend-java-player-service/src/main/java/com/app/playerservicejava/controller/chat/ChatController.java
+/Users/Pranav/pp/backend-java-player-service/src/main/java/com/app/playerservicejava/exception/GlobalExceptionHandler.java
+/Users/Pranav/pp/backend-java-player-service/src/main/java/com/app/playerservicejava/model/Player.java
+/Users/Pranav/pp/backend-java-player-service/src/main/java/com/app/playerservicejava/model/Players.java
+/Users/Pranav/pp/backend-java-player-service/src/main/java/com/app/playerservicejava/repository/PlayerRepository.java
+/Users/Pranav/pp/backend-java-player-service/src/main/java/com/app/playerservicejava/service/PlayerService.java
+/Users/Pranav/pp/backend-java-player-service/src/main/java/com/app/playerservicejava/service/chat/ChatClientService.java
